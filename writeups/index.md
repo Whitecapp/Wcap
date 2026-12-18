@@ -6,5 +6,5 @@
 
 | 0                                  |
 |:----------------------------------:|
-| [Airplane](./thm/airplane/main.md) |
-| [0day](./thm/0day/main.md)         |
+| [Airplane](./thm/airplane/index.md) |
+| [0day](./thm/0day/index.md)         |
