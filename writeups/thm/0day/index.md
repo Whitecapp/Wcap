@@ -1,3 +1,10 @@
+---
+
+title: 0day
+---
+
+{% raw %}
+
 # 0day Writeup TryHackMe
 
 <script src="https://tryhackme.com/badge/t/e8461900c0f93514be45432d2b0c91d066f766fa08efd9e15fb81297cda70df69d48b18d22a92f32987a53c1733e3ca4?theme=dark"></script>
@@ -112,3 +119,4 @@ The first thing I tried was *DirtyCow* (CVE 2016-5195, arbitrary file write): I 
 I then downloaded [cowroot](https://gist.githubusercontent.com/rverton/e9d4ff65d703a9084e85fa9df083c679/raw/9b1b5053e72a58b40b28d6799cf7979c53480715/cowroot.c), compiled and transfered it the same way as dirtyc0w; finally I obtained a root shell:
 
 ![](./images/2026-12-18_23-52.png)
+{% endraw %}

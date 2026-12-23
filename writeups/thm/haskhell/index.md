@@ -1,3 +1,6 @@
+---
+title: haskhell
+---
 {% raw %}
 
 # HaskHell Writeup TryHackMe
