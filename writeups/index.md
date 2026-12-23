@@ -9,3 +9,4 @@
 | [Airplane](./thm/airplane/index.md)   | 16/04/2025 |
 | [0day](./thm/0day/index.md)           | 19/12/2026 |
 | [Backtrack](./thm/backtrack/index.md) | 06/05/2025 |
+| [HaskHell](./thm/haskhell/index.md)   | 23/12/2026 |
