@@ -4,7 +4,8 @@
 
 ## TryHackMe
 
-| 0                                  |
-|:----------------------------------:|
-| [Airplane](./thm/airplane/index.md) |
-| [0day](./thm/0day/index.md)         |
+| Room                                  | Date       |
+|:-------------------------------------:|:----------:|
+| [Airplane](./thm/airplane/index.md)   | 16/04/2025 |
+| [0day](./thm/0day/index.md)           | 19/12/2026 |
+| [Backtrack](./thm/backtrack/index.md) | 06/05/2025 |
