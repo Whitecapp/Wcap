@@ -10,3 +10,4 @@
 | [0day](./thm/0day/index.md)           | 19/12/2026 |
 | [Backtrack](./thm/backtrack/index.md) | 06/05/2025 |
 | [HaskHell](./thm/haskhell/index.md)   | 23/12/2026 |
+| [Aster](./thm/aster/index.md)         | 22/12/2026 |
